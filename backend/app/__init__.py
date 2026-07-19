@@ -1,0 +1,1 @@
+"""VSS CRM Application Package"""
